@@ -2,7 +2,7 @@
 ## ➰ Iteratie 1 (15-19 apr)
 * [🤔 Analyseren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/1.-Analyseren#iteratie-1)
 * [✍ Ontwerpen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/2.-Ontwerpen#iteratie-1)
-* [🛠️ Bouwen](https://github.com/user-experience-enhanced-website/wiki/3.-Bouwen#iteratie-1)
+* [🛠️ Bouwen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/3.-Bouwen#iteratie-1)
 * [📊 Testen](https://github.com/user-experience-enhanced-website/wiki/5.-Testen#iteratie-1)
 ## ➰ Iteratie 2 (22-26 apr)
 * [🤔 Analyseren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/1.-Analyseren#iteratie-2)

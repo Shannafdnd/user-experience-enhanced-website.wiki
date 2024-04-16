@@ -1,4 +1,4 @@
-## [🏠 Home](https://github.com/Shannafdnd/the-web-is-for-everyone-interactive-functionality/wiki)
+## [🏠 Home](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki)
 ## ➰ Iteratie 1 (15-19 apr)
 * [🤔 Analyseren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/1.-Analyseren#iteratie-1)
 * [✍ Ontwerpen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/2.-Ontwerpen#iteratie-1)

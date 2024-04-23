@@ -6,7 +6,7 @@
 * [📊 Testen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/5.-Testen#iteratie-0-debug-code)
 ## ➰ Iteratie 1 (17-19 apr)
 * [✍ Ontwerpen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/2.-Ontwerpen#iteratie-1-client-side-js)
-* [🛠️ Bouwen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/3.-Bouwen#iteratie-1)
+* [🛠️ Bouwen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/3.-Bouwen#iteratie-1-client-side-js)
 * [📊 Testen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/5.-Testen#iteratie-0-debug-code)
 ## ➰ Iteratie 2 (22-26 apr)
 * [🤔 Analyseren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/1.-Analyseren#iteratie-2)

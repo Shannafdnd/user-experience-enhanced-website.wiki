@@ -9,7 +9,7 @@
 * [🛠️ Bouwen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/3.-Bouwen#iteratie-1-client-side-js)
 * [📊 Testen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/5.-Testen#iteratie-1-performance-test)
 ## ➰ Iteratie 2 (22-26 apr)
-* [🤔 Analyseren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/1.-Analyseren#iteratie-2-Performance-checklist)
+* [🤔 Analyseren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/1.-Analyseren#iteratie-2-performance-checklist)
 * [🛠️ Bouwen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/3.-Bouwen#iteratie-2-performance)
 * [📊 Testen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/5.-Testen#iteratie-2)
 ## ➰ Iteratie 3 ()

@@ -12,6 +12,6 @@
 * [🤔 Analyseren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/1.-Analyseren#iteratie-2-performance-checklist)
 * [🛠️ Bouwen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/3.-Bouwen#iteratie-2-performance)
 * [📊 Testen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/5.-Testen#iteratie-2)
+* [⚙️ Integreren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/4.-Intergreren#iteratie-2)
 ## ➰ Iteratie 3 ()
-* [⚙️ Integreren](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/4.-Intergreren#iteratie-3)
 * [📊 Testen](https://github.com/Shannafdnd/user-experience-enhanced-website/wiki/5.-Testen#iteratie-3)
